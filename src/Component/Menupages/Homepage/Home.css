@@ -1,0 +1,206 @@
+.hero {
+    background-image: url('../../../Assets/hero-bg.jpg');
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: cover;
+    background-attachment: fixed;
+    padding: 60px 40px;
+    height: 100vh;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+.herocontent {
+    background-color: rgba(240, 248, 255, 0.633);
+    padding: 30px 40px;
+    margin: 10px 0;
+    width: 500px;
+}
+
+.herocontent h1 {
+    padding: 10px;
+    font-style: italic;
+    letter-spacing: 5px;
+}
+
+.herocontent p {
+    padding: 10px;
+}
+
+.homeabout {
+    padding: 60px 40px;
+    background-color: aliceblue;
+    display: grid;
+    grid-template-columns: 600px 600px;
+    gap: 30px;
+    align-items: center;
+}
+
+.homeabout .aboutcontent {
+    padding: 30px 20px;
+    margin: 10px 0;
+}
+
+.aboutcontent h1 {
+    padding: 10px;
+    font-size: 38px;
+}
+
+.aboutcontent p {
+    padding: 10px;
+}
+
+.aboutcontent ul li {
+    list-style-type: none;
+    padding: 5px 10px;
+}
+
+.aboutcontent ul span {
+    color: green;
+    font-size: 28px;
+    margin: 0 10px;
+}
+
+.aboutimg {
+    padding: 20px;
+    margin: 10px 0;
+}
+
+.aboutimg img {
+    width: 100%;
+}
+
+.homecounting {
+    padding: 60px 40px;
+    background-color: azure;
+}
+
+.countingbox {
+    padding: 50px 20px;
+    margin: 10px 10px;
+    background-color: rgb(225, 240, 254);
+    text-align: center;
+    width: 300px;
+}
+
+.countingbox h2 {
+    font-size: 36px;
+    color: green;
+    padding: 10px;
+}
+
+.countingbox p {
+    padding: 5px;
+    color: grey;
+}
+
+.countingauto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.homecontact {
+    padding: 60px 40px;
+    background-color: rgb(215, 215, 213);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.contactright,
+.contactleft {
+    width: 600px;
+    margin: 10px 0;
+}
+
+.contactinfo {
+    background-color: aliceblue;
+    padding: 30px 20px;
+    margin: 10px 5px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.contactinfo .infobox {
+    background-color: green;
+    padding: 20px;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 20px;
+    margin: 0 5px;
+}
+
+.contactright h2 {
+    font-size: 28px;
+    padding: 10px;
+}
+
+.feilds {
+    padding: 10px 5px;
+    margin: 5px 5px;
+}
+
+.feilds input,
+.feilds textarea {
+    width: 100%;
+    padding: 10px 5px;
+    outline: none;
+    color: green;
+}
+
+.feilds p {
+    color: red;
+    padding: 5px;
+    font-size: 12px;
+    font-style: italic;
+    font-weight: 600;
+}
+
+@media (min-width: 320px) and (max-width:480px) {
+    .hero {
+        padding: 60px 0;
+    }
+
+    .herocontent {
+        width: inherit;
+        padding: 10px;
+    }
+
+    .herocontent h1 {
+        font-size: 18px;
+    }
+
+    .homeabout {
+        padding: 60px 0;
+        display: block;
+    }
+
+    .aboutcontent h1 {
+        font-size: 28px;
+    }
+
+    .homecounting {
+        padding: 60px 0;
+    }
+
+    .countingauto {
+        display: block;
+    }
+
+    .countingbox {
+        width: inherit;
+    }
+
+    .homecontact {
+        padding: 60px 0;
+        display: block;
+    }
+
+    .contactleft,
+    .contactright {
+        width: inherit;
+    }
+}

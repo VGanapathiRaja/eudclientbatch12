@@ -1,0 +1,49 @@
+footer {
+    background-color: #e5e4e4;
+    padding: 60px 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footerbox {
+    width: 400px;
+    padding: 10px 15px;
+    margin: 10px 0;
+}
+
+.footerbox ul li {
+    list-style-type: none;
+    padding: 10px 5px;
+}
+
+.footerbox h3 {
+    font-size: 28px;
+    color: green;
+}
+
+.iconbox ul li {
+    display: inline-block;
+    border: 1px solid green;
+    margin: 5px;
+    padding: 10px;
+}
+
+footer a {
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    footer {
+        display: block;
+        padding: 60px 0;
+    }
+
+    .footerbox {
+        width: inherit;
+    }
+
+    .footerbox p {
+        text-align: justify;
+    }
+}
